@@ -1,0 +1,17 @@
+[Unit]
+Description=API Workbench personal Postman-lite web service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hevin/Developer/tools/api-workbench/backend
+Environment=API_WORKBENCH_BIND=127.0.0.1:8787
+Environment=API_WORKBENCH_FRONTEND_DIR=/home/hevin/Developer/tools/api-workbench/frontend/dist
+ExecStart=/home/hevin/Developer/tools/api-workbench/backend/target/release/backend
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
