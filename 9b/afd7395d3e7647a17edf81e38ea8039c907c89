@@ -1,0 +1,37 @@
+backend/src/main.rs
+  6e5c480ee5c06105 1-3,5-11,13-91,93-222
+.gitignore
+  6e5c480ee5c06105 1-8
+README.md
+  6e5c480ee5c06105 1-53
+frontend/vite.config.ts
+  6e5c480ee5c06105 3-12
+frontend/src/index.css
+  6e5c480ee5c06105 1-54
+scripts/dev.sh
+  6e5c480ee5c06105 1-19
+frontend/src/App.tsx
+  6e5c480ee5c06105 1-501
+systemd/api-workbench.service
+  6e5c480ee5c06105 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "9bafd7395d3e7647a17edf81e38ea8039c907c89",
+  "prompts": {
+    "6e5c480ee5c06105": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f88fd-8c4d-7480-88f7-255bcebccab6",
+        "model": "glm-latest-auto"
+      },
+      "human_author": "hevinlacia",
+      "messages": [],
+      "total_additions": 850,
+      "total_deletions": 387,
+      "accepted_lines": 846,
+      "overriden_lines": 3
+    }
+  }
+}
